@@ -194,10 +194,9 @@ If you want to add something you can ask a pull request or send me the link on [
 
 - [https://github.com/hslatman/awesome-threat-intelligence](https://github.com/hslatman/awesome-threat-intelligence) - A curated list of awesome Threat Intelligence resources
 - [https://otx.alienvault.com/](https://otx.alienvault.com/) - The World’s First Truly Open Threat Intelligence Community
-- [https://www.threatcrowd.org/](https://www.threatcrowd.org/) - A Search Engine for Threats
 - [https://www.virustotal.com/gui/home/search](https://www.virustotal.com/gui/home/search) - Analyze suspicious files and URLs to detect types of malware, automatically share them with the security community
-- [https://community.riskiq.com/](https://community.riskiq.com/) - RiskIQ Community brings petabytes of internet intelligence directly to your fingertips. Investigate threats by pivoting through attacker infrastructure data.
 - [https://attack.mitre.org/](https://attack.mitre.org/) - MITRE ATT&CK™ is a globally-accessible knowledge base of adversary tactics and techniques based on real-world observations. The ATT&CK knowledge base is used as a foundation for the development of specific threat models and methodologies in the private sector, in government, and in the cybersecurity product and service community.
+- [https://netapi.com/datasets-all-domains/](https://netapi.com/datasets-all-domains/) - NetAPI: daily lists of all registered domains per TLD with IP, nameservers, registrar and WHOIS dates, plus the domains registered and deleted in the last 24 hours
 
 ## Lockpicking / Physical Security - [Back To Menu](#menu)
 
