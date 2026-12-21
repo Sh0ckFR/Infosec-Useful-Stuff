@@ -89,6 +89,7 @@ If you want to add something you can ask a pull request or send me the link on [
 - [https://github.com/OWASP/Amass](https://github.com/OWASP/Amass) - In-depth Attack Surface Mapping and Asset Discovery https://owasp.org/www-project-amass/
 - [https://github.com/projectdiscovery/subfinder](https://github.com/projectdiscovery/subfinder) - subfinder is a subdomain discovery tool that discovers valid subdomains for websites by using passive online sources.
 - [https://pentester.land/tutorials/2018/10/25/source-code-disclosure-via-exposed-git-folder.html](https://pentester.land/tutorials/2018/10/25/source-code-disclosure-via-exposed-git-folder.html) - Source code disclosure via exposed .git folder
+- [HackerMe](https://hackerme.ai/) - External website security scanner with a free tier; reports findings and fixes in plain language, with daily automated monitoring.
 
 ### Generic stuff
 
