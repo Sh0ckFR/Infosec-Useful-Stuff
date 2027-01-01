@@ -198,6 +198,7 @@ If you want to add something you can ask a pull request or send me the link on [
 - [https://www.virustotal.com/gui/home/search](https://www.virustotal.com/gui/home/search) - Analyze suspicious files and URLs to detect types of malware, automatically share them with the security community
 - [https://attack.mitre.org/](https://attack.mitre.org/) - MITRE ATT&CK™ is a globally-accessible knowledge base of adversary tactics and techniques based on real-world observations. The ATT&CK knowledge base is used as a foundation for the development of specific threat models and methodologies in the private sector, in government, and in the cybersecurity product and service community.
 - [https://netapi.com/datasets-all-domains/](https://netapi.com/datasets-all-domains/) - NetAPI: daily lists of all registered domains per TLD with IP, nameservers, registrar and WHOIS dates, plus the domains registered and deleted in the last 24 hours
+- [https://scanify.to/](https://scanify.to/) - Scanify: checks a link, file or IP address for phishing and malware, with the redirects, domain age and a screenshot of the page
 
 ## Lockpicking / Physical Security - [Back To Menu](#menu)
 
